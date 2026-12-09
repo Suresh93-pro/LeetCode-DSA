@@ -10,14 +10,24 @@ class Solution {
             right++;
         }
         else  {
-            if(right > 0 &&  typed.charAt(right) == charAt(right-1)) {
-                right++;
+            if(right > 0 &&  typed.charAt(right) == typed.charAt(right-1)) {
+            right++;
             }
         
             else {
                 return false;
         }
       }
+      }
+      while(right < typed.length()) {
+         if(right > 0 &&  typed.charAt(right) == typed.charAt(right-1)) {
+            right++;
+            }
+        
+            else {
+                return false;
+        }
+
       }
       return true;
     }
