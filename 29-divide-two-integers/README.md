@@ -5,9 +5,9 @@
 | **Difficulty** | Medium |
 | **Tags** | `Math`, `Bit Manipulation` |
 | **Language** | java |
-| **Runtime** | 224 ms |
-| **Memory** | 41.3 MB |
-| **Synced** | 2026-12-11T17:00:40.971Z |
+| **Runtime** | 0 ms |
+| **Memory** | 41 MB |
+| **Synced** | 2026-12-11T17:01:52.771Z |
 
 ## Links
 
