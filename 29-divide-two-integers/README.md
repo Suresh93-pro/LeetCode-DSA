@@ -6,8 +6,8 @@
 | **Tags** | `Math`, `Bit Manipulation` |
 | **Language** | java |
 | **Runtime** | 0 ms |
-| **Memory** | 41.1 MB |
-| **Synced** | 2026-12-11T16:46:47.568Z |
+| **Memory** | 41.6 MB |
+| **Synced** | 2026-12-11T16:48:17.361Z |
 
 ## Links
 
