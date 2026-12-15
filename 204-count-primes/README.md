@@ -5,9 +5,9 @@
 | **Difficulty** | Medium |
 | **Tags** | `Array`, `Math`, `Enumeration`, `Number Theory`, `Primality Test`, `Sieve Theory`, `Prime Number Sieve` |
 | **Language** | java |
-| **Runtime** | 0 ms |
-| **Memory** | 41.5 MB |
-| **Synced** | 2026-12-15T11:59:58.643Z |
+| **Runtime** | 124 ms |
+| **Memory** | 50.6 MB |
+| **Synced** | 2026-12-15T12:05:21.035Z |
 
 ## Links
 
