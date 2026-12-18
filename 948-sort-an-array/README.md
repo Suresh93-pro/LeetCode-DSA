@@ -5,9 +5,9 @@
 | **Difficulty** | Medium |
 | **Tags** | `Array`, `Divide and Conquer`, `Sorting`, `Heap (Priority Queue)`, `Merge Sort`, `Bucket Sort`, `Radix Sort`, `Counting Sort` |
 | **Language** | java |
-| **Runtime** | 100 ms |
-| **Memory** | 79.8 MB |
-| **Synced** | 2026-12-18T17:04:21.101Z |
+| **Runtime** | 0 ms |
+| **Memory** | 41.6 MB |
+| **Synced** | 2026-12-18T17:10:02.074Z |
 
 ## Links
 
