@@ -1,22 +1,13 @@
 class Solution {
-    public boolean find132pattern(int[] nums) {
-
-        int left = 0;
-        int middle =1;
-        int right=2;
-
-        while(right<nums.length) {
-
-            if(nums[left] < nums[middle] && nums[middle] > nums[right]) {
+    public boolean find132pattern (int[] nums) {
+        Stack <Integer> stack = new Stack ();
+        int second = Integer.MIN_VALUE;
+        for (int i = nums.length - 1; i >= 0; i--) {
+            if (nums [i] < second)
                 return true;
-            }
-            else {
-                left++;
-                middle++;
-                right++;
-
-            }
-            
+            while (!stack.isEmpty() && nums [i] > stack.peek ())
+                second = stack.pop ();
+            stack.push (nums [i]);
         }
         return false;
     }

@@ -5,9 +5,9 @@
 | **Difficulty** | Medium |
 | **Tags** | `Array`, `Binary Search`, `Stack`, `Monotonic Stack`, `Ordered Set` |
 | **Language** | java |
-| **Runtime** | 0 ms |
-| **Memory** | 41.7 MB |
-| **Synced** | 2026-12-18T16:45:00.774Z |
+| **Runtime** | 38 ms |
+| **Memory** | 98.6 MB |
+| **Synced** | 2026-12-18T16:47:18.423Z |
 
 ## Links
 
