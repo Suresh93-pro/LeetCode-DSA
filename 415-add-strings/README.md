@@ -5,9 +5,9 @@
 | **Difficulty** | Easy |
 | **Tags** | `Math`, `String`, `Simulation` |
 | **Language** | java |
-| **Runtime** | 0 ms |
-| **Memory** | 41.8 MB |
-| **Synced** | 2026-12-19T11:52:53.858Z |
+| **Runtime** | 2 ms |
+| **Memory** | 42.9 MB |
+| **Synced** | 2026-12-19T11:58:56.888Z |
 
 ## Links
 
