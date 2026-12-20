@@ -5,9 +5,9 @@
 | **Difficulty** | Easy |
 | **Tags** | `Array` |
 | **Language** | java |
-| **Runtime** | 0 ms |
-| **Memory** | 41.8 MB |
-| **Synced** | 2026-12-20T10:45:33.417Z |
+| **Runtime** | 2 ms |
+| **Memory** | 46.8 MB |
+| **Synced** | 2026-12-20T10:47:33.781Z |
 
 ## Links
 
