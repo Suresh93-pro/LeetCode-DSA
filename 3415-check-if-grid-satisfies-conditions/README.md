@@ -6,8 +6,8 @@
 | **Tags** | `Array`, `Matrix` |
 | **Language** | java |
 | **Runtime** | 2 ms |
-| **Memory** | 46.1 MB |
-| **Synced** | 2026-12-22T16:41:23.310Z |
+| **Memory** | 46 MB |
+| **Synced** | 2026-12-22T16:42:33.485Z |
 
 ## Links
 
