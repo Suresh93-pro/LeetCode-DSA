@@ -5,9 +5,9 @@
 | **Difficulty** | Easy |
 | **Tags** | `Math` |
 | **Language** | java |
-| **Runtime** | 2 ms |
-| **Memory** | 41.9 MB |
-| **Synced** | 2026-12-17T04:07:30.188Z |
+| **Runtime** | 1 ms |
+| **Memory** | 41.8 MB |
+| **Synced** | 2026-12-24T16:12:19.839Z |
 
 ## Links
 
